@@ -1,0 +1,66 @@
+╔══════════════════════════════════════════════════════╗
+║   INSTALAR LA APP EN ANDROID CON CHROME - PWA       ║
+╚══════════════════════════════════════════════════════╝
+
+OPCIÓN A — Desde tu PC (recomendada)
+──────────────────────────────────────────────────────
+Necesitas un servidor web local. Es muy fácil:
+
+  1. Instala Python (gratis): https://python.org
+     (Windows: descarga e instala, marca "Add to PATH")
+
+  2. Abre una terminal/cmd en esta carpeta y ejecuta:
+       python -m http.server 8080
+
+  3. En tu PC abre Chrome y ve a:
+       http://localhost:8080
+
+  4. Para acceder desde tu Android (misma red WiFi):
+     • Encuentra la IP de tu PC:
+       Windows: ejecuta "ipconfig" → busca "IPv4"
+       Ej: 192.168.1.15
+     • En Chrome de tu Android ve a:
+       http://192.168.1.15:8080
+
+  5. En Chrome Android:
+     • Toca los 3 puntos (menú) arriba a la derecha
+     • Toca "Añadir a pantalla de inicio"
+     • Confirma → ¡queda como app instalada!
+
+
+OPCIÓN B — Subir a un hosting gratuito
+──────────────────────────────────────────────────────
+Sube los 5 archivos a cualquier hosting gratuito:
+
+  NETLIFY (más fácil):
+  1. Ve a https://netlify.com y crea cuenta gratis
+  2. Arrastra toda esta carpeta a la web de Netlify
+  3. Te da una URL tipo: https://tuapp.netlify.app
+  4. Ábrela en Chrome de tu Android
+  5. Menú (3 puntos) → "Añadir a pantalla de inicio"
+
+  GITHUB PAGES:
+  1. Crea cuenta en https://github.com
+  2. Nuevo repositorio → sube los 5 archivos
+  3. Settings → Pages → Source: main branch
+  4. Obtienes URL: https://tuusuario.github.io/tuRepo
+  5. Mismo proceso en Chrome Android
+
+
+ARCHIVOS DE ESTA CARPETA
+──────────────────────────────────────────────────────
+  index.html    → La aplicación completa (2500 palabras)
+  manifest.json → Configuración de la PWA
+  sw.js         → Service Worker (funciona sin internet)
+  icon-192.png  → Icono para la pantalla de inicio
+  icon-512.png  → Icono en alta resolución
+
+
+CARACTERÍSTICAS
+──────────────────────────────────────────────────────
+  ✅ Funciona SIN internet (después de la primera carga)
+  ✅ Aparece en la pantalla de inicio como app nativa
+  ✅ Sin barra de navegación del navegador (fullscreen)
+  ✅ Progreso guardado permanentemente
+  ✅ 2.500 palabras en 62 categorías
+  ✅ Compatible con Android 5.0 en adelante
